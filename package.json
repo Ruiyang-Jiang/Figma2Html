@@ -1,0 +1,21 @@
+{
+  "name": "softlight-figma2html",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "dev": "node --loader ts-node/esm src/index.ts",
+    "start": "node dist/index.js",
+    "gen": "node --loader ts-node/esm src/index.ts"
+  },
+  "dependencies": {
+    "node-fetch": "^3.3.2",
+    "mkdirp": "^3.0.1"
+  },
+  "devDependencies": {
+    "ts-node": "^10.9.2",
+    "typescript": "^5.6.3",
+    "@types/node": "^22.5.0"
+  }
+}
